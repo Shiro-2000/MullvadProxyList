@@ -1,0 +1,4 @@
+socks5h://hu-bud-wg-socks5-101.relays.mullvad.net:1080
+socks5h://hu-bud-wg-socks5-102.relays.mullvad.net:1080
+socks5h://hu-bud-wg-socks5-201.relays.mullvad.net:1080
+socks5h://hu-bud-wg-socks5-202.relays.mullvad.net:1080

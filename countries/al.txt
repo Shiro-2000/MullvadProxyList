@@ -1,0 +1,4 @@
+socks5h://al-tia-wg-socks5-001.relays.mullvad.net:1080
+socks5h://al-tia-wg-socks5-002.relays.mullvad.net:1080
+socks5h://al-tia-wg-socks5-003.relays.mullvad.net:1080
+socks5h://al-tia-wg-socks5-004.relays.mullvad.net:1080
